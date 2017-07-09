@@ -28,3 +28,8 @@ plt.ion()
 plt.imshow(b[0].transpose(1,2,0))
 b[0]
 ```
+
+## Installation Documentation
+
+[TX2 Installation] (https://github.com/fubarlabs/autonomous/blob/master/installation.md)
+[Raspberry PI Installation TBD]
