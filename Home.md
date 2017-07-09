@@ -33,3 +33,8 @@ b[0]
 
 [TX2 Installation] (https://github.com/fubarlabs/autonomous/blob/master/installation.md)
 [Raspberry PI Installation TBD]
+
+### Enable Raspberry PI USB Camera
+```bash
+sudo modprobe bcm2835-v4l2
+```
