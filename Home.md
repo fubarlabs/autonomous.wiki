@@ -10,3 +10,7 @@ Explanation of the car model:
 
 Papers for review:
 * The DAVE network,  http://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
+
+## Data Format:
+
+## Data Examples:
