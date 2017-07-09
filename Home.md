@@ -35,6 +35,14 @@ b[0]
 [Raspberry PI Installation TBD]
 
 ### Enable Raspberry PI USB Camera
+
+Add Video for Linux 2 (v4l2) to the PI:
+```bash
+sudo apt-get install v4l-utils
+```
+
+Add USB video camera kernel module
+
 ```bash
 sudo modprobe bcm2835-v4l2
 ```
