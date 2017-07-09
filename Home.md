@@ -15,3 +15,16 @@ Papers for review:
 
 ## Data Examples:
 [Otto Tractor Bay Area Makerfaire 2017](https://drive.google.com/drive/folders/0B0sbp5DfsT08bl9fNlB2dGdSMHc?usp=sharing)
+
+## Date Read Example Code:
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+a = np.load("imgs_2017-05-15_22:13:47.npz")
+a.keys()
+b = a['arr_0']
+b.shape
+plt.ion()
+plt.imshow(b[0].transpose(1,2,0))
+b[0]
+```
