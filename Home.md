@@ -12,9 +12,14 @@ Papers for review:
 * The DAVE network,  http://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
 
 ## Data Format:
+[PEP8](https://www.python.org/dev/peps/pep-0008/)
+
 
 ## Data Examples:
 [Otto Tractor Bay Area Makerfaire 2017](https://drive.google.com/drive/folders/0B0sbp5DfsT08bl9fNlB2dGdSMHc?usp=sharing)
+
+## Suggested Development Environment(s)
+[Atom](https://www.youtube.com/watch?v=DjEuROpsvp4&t=1149s)
 
 ## Date Read Example Code:
 ```python
