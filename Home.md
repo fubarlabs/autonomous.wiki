@@ -14,6 +14,8 @@ Papers for review:
 ## Data Format:
 [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
+[PEP20](https://www.python.org/dev/peps/pep-0020/)
+
 
 ## Data Examples:
 [Otto Tractor Bay Area Makerfaire 2017](https://drive.google.com/drive/folders/0B0sbp5DfsT08bl9fNlB2dGdSMHc?usp=sharing)
