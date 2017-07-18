@@ -13,6 +13,7 @@ Papers for review:
 
 ## Data Format:
 Python Development:
+
 [Python Best Practices (Digested)](https://gist.github.com/sloria/7001839)
 
 [PEP8](https://www.python.org/dev/peps/pep-0008/)
