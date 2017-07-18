@@ -12,6 +12,9 @@ Papers for review:
 * The DAVE network,  http://images.nvidia.com/content/tegra/automotive/images/2016/solutions/pdf/end-to-end-dl-using-px.pdf
 
 ## Data Format:
+Python Development:
+[Python Best Practices (Digested)](https://gist.github.com/sloria/7001839)
+
 [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 [PEP20](https://www.python.org/dev/peps/pep-0020/)
